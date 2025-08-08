@@ -1,0 +1,67 @@
+.main {
+  min-height: 100vh;
+  background-color: aqua;
+}
+.main .select {
+  padding: 50px;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  justify-content: flex-start;
+}
+.main .select a {
+  padding: 10px 20px;
+  background: linear-gradient(to right, #4caf50, #00bcd4);
+  color: #fff;
+  border-radius: 8px;
+  width: 150px;
+  text-align: center;
+}
+.main .select a:hover {
+  color: #fff568;
+}
+.main .select table thead tr {
+  height: 40px;
+  color: #333;
+}
+.main .select table thead tr th, .main .select table thead tr td {
+  text-align: center;
+}
+.main .select table tbody tr {
+  height: 40px;
+  color: #333;
+}
+.main .select table tbody tr th, .main .select table tbody tr td {
+  text-align: center;
+}
+.main .select table tbody tr th {
+  color: #fff568;
+}
+.main .select table tbody tr td {
+  color: #fff;
+}
+.main .select table tbody tr .details-td-sections {
+  width: 200px;
+}
+.main .select table tbody tr .operation {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  align-items: center;
+}
+.main .select table tbody tr .operation .a-oprat {
+  padding: 2px 10px;
+  width: 100px;
+  background: linear-gradient(to right, #4caf50, #00bcd4);
+  color: #fff;
+  border-radius: 5px;
+  border: none;
+  cursor: pointer;
+  color: 15px;
+}
+.main .select table tbody tr .operation .a-oprat:hover {
+  background: linear-gradient(to left, #4caf50, #00bcd4);
+  transition: all 0.5s;
+  color: #fff568;
+}/*# sourceMappingURL=style.css.map */
